@@ -1,0 +1,27 @@
+[
+  {
+    "host": "203.0.113.10",
+    "port": 22,
+    "service": "ssh",
+    "internet_facing": true
+  },
+  {
+    "host": "203.0.113.11",
+    "port": 23,
+    "service": "telnet",
+    "internet_facing": true
+  },
+  {
+    "host": "203.0.113.12",
+    "port": 3306,
+    "service": "mysql",
+    "internet_facing": true
+  },
+  {
+    "host": "203.0.113.13",
+    "port": 443,
+    "service": "https",
+    "internet_facing": true,
+    "eol": false
+  }
+]
