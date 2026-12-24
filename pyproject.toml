@@ -1,0 +1,19 @@
+[build-system]
+requires=["setuptools>=61"]
+build-backend="setuptools.build_meta"
+
+[project]
+name="attack-surface-exposure-scorer"
+version="1.0.0"
+description="Score external exposure from service inventory, offline"
+readme="README.md"
+license={text="MIT"}
+authors=[{name="Sajid Hussain Raza", email="info@cyberlegends.org"}]
+requires-python=">=3.9"
+keywords=["attack-surface", "vapt", "exposure-management", "network-security", "python"]
+
+[project.scripts]
+attack-surface-exposure-scorer="attack_surface_exposure_scorer.cli:main"
+
+[tool.setuptools.packages.find]
+where=["src"]
